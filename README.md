@@ -17,3 +17,10 @@
 
 ## How to Run
 - mvn test
+  
+- ## ✅ Features
+- Hybrid framework using Page Object Model (POM)
+- TestNG based execution
+- Maven build support
+- Reusable utilities and base classes
+- Easy CI/CD integration
