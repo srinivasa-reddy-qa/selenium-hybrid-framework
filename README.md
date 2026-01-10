@@ -5,7 +5,7 @@
 - Selenium WebDriver
 - TestNG
 - Maven
-
+ 
 ## Framework Features
 - Page Object Model (POM)
 - Maven based execution
